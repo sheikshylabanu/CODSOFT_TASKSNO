@@ -1,0 +1,1001 @@
+Student_ID,Student_Name,Class,Subject,Academic_Session,Marks_Obtained,Max_Marks,Attendance_Pct,Grade
+STU-1001,Devika Pillai,10-A,English,2025-26,76,100,78.4,B+
+STU-1002,Divya Mehta,10-A,Mathematics,2025-26,77,100,93.6,B+
+STU-1003,Siddharth Kulkarni,10-B,Social Studies,2025-26,59,100,86.2,D
+STU-1004,Nikhil Roy,11-B,Mathematics,2026-27,82,100,87.8,A
+STU-1005,Pooja Nair,11-A,English,2025-26,87,100,100.0,A
+STU-1006,Pooja Das,10-B,English,2026-27,54,100,100.0,D
+STU-1007,Rohan Shah,11-B,English,2026-27,69,100,92.3,C+
+STU-1008,Nikhil Sen,12-A,Mathematics,2025-26,81,100,94.2,A
+STU-1009,Tara Roy,10-A,English,2025-26,78,100,96.8,B+
+STU-1010,Pooja Joshi,12-A,English,2026-27,96,100,91.4,A+
+STU-1011,Karan Rao,11-B,Computer Science,2025-26,75,100,98.5,B+
+STU-1012,Kavya Nair,11-A,Mathematics,2024-25,65,100,85.2,C+
+STU-1013,Devika Shah,12-A,Computer Science,2024-25,60,100,92.1,C
+STU-1014,Rahul Kapoor,12-A,Social Studies,2025-26,83,100,90.9,A
+STU-1015,Kavya Kapoor,11-B,Science,2026-27,61,100,95.8,C
+STU-1016,Ananya Das,10-A,Computer Science,2026-27,59,100,92.6,D
+STU-1017,Kavya Pillai,12-B,Mathematics,2025-26,89,100,94.4,A
+STU-1018,Neha Iyer,11-A,Computer Science,2024-25,61,100,96.5,C
+STU-1019,Tara Mehta,11-B,Mathematics,2025-26,59,100,85.1,D
+STU-1020,Kabir Bose,12-B,Computer Science,2026-27,78,100,91.2,B+
+STU-1021,Aarav Pillai,10-A,Social Studies,2026-27,53,100,89.9,D
+STU-1022,Tara Singh,12-B,English,2024-25,61,100,93.8,C
+STU-1023,Shruti Sen,12-A,Science,2025-26,83,100,86.9,A
+STU-1024,Shruti Iyer,11-B,Mathematics,2024-25,61,100,86.9,C
+STU-1025,Shruti Menon,10-B,Social Studies,2025-26,81,100,83.2,A
+STU-1026,Riya Bose,11-B,Social Studies,2025-26,70,100,87.7,B
+STU-1027,Harsh Bose,11-B,Social Studies,2025-26,76,100,79.8,B+
+STU-1028,Vikram Bose,12-A,Science,2026-27,81,100,87.5,A
+STU-1029,Tara Bose,10-A,Science,2025-26,87,100,87.6,A
+STU-1030,Rohan Iyer,12-A,English,2024-25,73,100,88.8,B
+STU-1031,Arjun Joshi,12-B,Science,2026-27,100,100,92.0,A+
+STU-1032,Tara Menon,12-B,Computer Science,2026-27,90,100,72.6,A+
+STU-1033,Riya Gupta,10-A,Computer Science,2025-26,75,100,87.7,B+
+STU-1034,Arjun Bose,12-A,Social Studies,2024-25,74,100,91.6,B
+STU-1035,Riya Kapoor,11-A,English,2026-27,63,100,94.4,C
+STU-1036,Rohan Joshi,11-A,Social Studies,2024-25,67,100,85.7,C+
+STU-1037,Devika Joshi,10-B,Social Studies,2025-26,92,100,89.1,A+
+STU-1038,Karan Bose,10-A,Social Studies,2025-26,84,100,97.9,A
+STU-1039,Karan Shah,12-B,Social Studies,2024-25,65,100,82.1,C+
+STU-1040,Riya Shah,10-A,Computer Science,2024-25,100,100,86.8,A+
+STU-1041,Vikram Patel,11-B,Social Studies,2026-27,88,100,86.2,A
+STU-1042,Siddharth Roy,10-B,Social Studies,2026-27,66,100,76.3,C+
+STU-1043,Divya Iyer,11-B,Science,2024-25,54,100,87.1,D
+STU-1044,Shruti Roy,10-B,Science,2024-25,75,100,92.4,B+
+STU-1045,Kavya Pillai,11-A,English,2024-25,78,100,87.8,B+
+STU-1046,Aarav Shah,10-A,English,2025-26,91,100,97.1,A+
+STU-1047,Sneha Kapoor,12-A,Science,2024-25,91,100,85.5,A+
+STU-1048,Aditi Mehta,10-B,Social Studies,2024-25,70,100,89.0,B
+STU-1049,Devika Mehta,10-B,Computer Science,2024-25,82,100,98.2,A
+STU-1050,Pooja Sen,12-B,English,2024-25,67,100,87.9,C+
+STU-1051,Manish Verma,11-B,Mathematics,2025-26,55,100,95.9,D
+STU-1052,Arjun Verma,12-B,Science,2025-26,88,100,82.8,A
+STU-1053,Riya Iyer,10-A,Social Studies,2024-25,65,100,100.0,C+
+STU-1054,Shruti Nair,11-B,Social Studies,2026-27,85,100,87.9,A
+STU-1055,Manish Mehta,12-B,Mathematics,2025-26,73,100,98.7,B
+STU-1056,Aarav Reddy,11-B,Social Studies,2025-26,70,100,83.9,B
+STU-1057,Shruti Nair,11-A,Computer Science,2026-27,85,100,100.0,A
+STU-1058,Divya Iyer,12-B,Mathematics,2025-26,69,100,95.6,C+
+STU-1059,Priya Pillai,10-B,Computer Science,2024-25,74,100,92.2,B
+STU-1060,Priya Verma,12-A,Science,2025-26,70,100,91.2,B
+STU-1061,Shruti Kapoor,11-A,Mathematics,2024-25,83,100,84.2,A
+STU-1062,Pooja Kulkarni,12-B,Computer Science,2024-25,70,100,75.4,B
+STU-1063,Rohan Reddy,11-B,English,2026-27,87,100,87.2,A
+STU-1064,Meera Kapoor,11-B,Science,2024-25,62,100,88.8,C
+STU-1065,Kavya Iyer,11-A,Social Studies,2026-27,82,100,95.4,A
+STU-1066,Manish Roy,12-A,Mathematics,2024-25,74,100,87.2,B
+STU-1067,Aditi Nair,10-B,English,2024-25,85,100,100.0,A
+STU-1068,Shruti Sharma,12-B,Computer Science,2024-25,60,100,76.0,C
+STU-1069,Ananya Sen,10-B,Computer Science,2025-26,73,100,85.9,B
+STU-1070,Kabir Shah,10-A,Computer Science,2024-25,80,100,96.6,A
+STU-1071,Devika Kulkarni,11-A,English,2026-27,71,100,90.7,B
+STU-1072,Manish Iyer,12-B,Social Studies,2026-27,100,100,81.2,A+
+STU-1073,Kabir Gupta,10-A,English,2024-25,74,100,90.7,B
+STU-1074,Shruti Menon,10-B,English,2026-27,75,100,94.1,B+
+STU-1075,Shruti Joshi,12-B,English,2026-27,59,100,97.3,D
+STU-1076,Rohan Reddy,10-A,Science,2026-27,97,100,82.2,A+
+STU-1077,Sneha Das,10-B,Social Studies,2025-26,85,100,86.5,A
+STU-1078,Rohan Shah,12-A,Social Studies,2024-25,76,100,88.7,B+
+STU-1079,Vikram Reddy,10-A,English,2025-26,78,100,86.4,B+
+STU-1080,Pooja Kapoor,12-B,English,2025-26,100,100,81.7,A+
+STU-1081,Nikhil Gupta,11-B,Mathematics,2026-27,56,100,85.1,D
+STU-1082,Rahul Sen,12-A,Mathematics,2026-27,67,100,94.9,C+
+STU-1083,Riya Das,11-A,Computer Science,2024-25,79,100,98.4,B+
+STU-1084,Devika Nair,12-A,English,2025-26,71,100,86.3,B
+STU-1085,Rohan Iyer,12-B,Social Studies,2026-27,67,100,96.9,C+
+STU-1086,Tara Shah,10-A,Mathematics,2024-25,70,100,86.5,B
+STU-1087,Divya Shah,10-B,Computer Science,2026-27,85,100,75.8,A
+STU-1088,Arjun Singh,11-A,English,2025-26,87,100,91.6,A
+STU-1089,Manish Mehta,10-A,English,2025-26,79,100,84.9,B+
+STU-1090,Divya Roy,11-A,Computer Science,2024-25,67,100,100.0,C+
+STU-1091,Vikram Iyer,12-B,English,2024-25,81,100,90.3,A
+STU-1092,Nikhil Menon,11-B,Computer Science,2026-27,87,100,73.6,A
+STU-1093,Kabir Iyer,10-A,Computer Science,2024-25,76,100,87.3,B+
+STU-1094,Kavya Gupta,10-B,Science,2025-26,51,100,95.4,D
+STU-1095,Meera Pillai,11-A,Computer Science,2025-26,61,100,87.8,C
+STU-1096,Aarav Roy,10-A,Science,2024-25,72,100,94.2,B
+STU-1097,Neha Mehta,12-A,English,2026-27,74,100,100.0,B
+STU-1098,Nikhil Rao,11-A,Science,2024-25,82,100,85.6,A
+STU-1099,Kavya Bose,11-B,Science,2025-26,73,100,89.0,B
+STU-1100,Riya Iyer,12-B,Mathematics,2024-25,61,100,88.2,C
+STU-1101,Arjun Pillai,12-B,Social Studies,2026-27,84,100,87.4,A
+STU-1102,Karan Rao,11-A,Computer Science,2024-25,70,100,91.9,B
+STU-1103,Meera Pillai,10-B,Computer Science,2026-27,75,100,87.6,B+
+STU-1104,Kavya Roy,10-B,Social Studies,2024-25,58,100,83.1,D
+STU-1105,Rohan Iyer,11-B,English,2024-25,88,100,92.2,A
+STU-1106,Harsh Singh,12-B,Mathematics,2026-27,72,100,70.5,B
+STU-1107,Ananya Menon,11-A,Science,2026-27,82,100,88.8,A
+STU-1108,Devika Bose,11-B,Computer Science,2026-27,77,100,95.8,B+
+STU-1109,Pooja Das,10-A,Social Studies,2025-26,50,100,100.0,D
+STU-1110,Rohan Menon,10-B,Mathematics,2025-26,100,100,79.7,A+
+STU-1111,Aditi Menon,11-A,Computer Science,2026-27,70,100,84.7,B
+STU-1112,Priya Menon,12-B,Mathematics,2024-25,84,100,100.0,A
+STU-1113,Kavya Nair,12-B,Mathematics,2024-25,72,100,100.0,B
+STU-1114,Kavya Das,10-B,Science,2026-27,70,100,94.2,B
+STU-1115,Manish Roy,11-B,Computer Science,2025-26,80,100,87.8,A
+STU-1116,Riya Verma,10-A,Mathematics,2026-27,64,100,85.7,C
+STU-1117,Nikhil Menon,12-B,Science,2026-27,75,100,84.9,B+
+STU-1118,Devika Menon,11-A,Mathematics,2025-26,68,100,91.3,C+
+STU-1119,Meera Kulkarni,10-B,Science,2024-25,69,100,80.2,C+
+STU-1120,Priya Sharma,10-A,Computer Science,2026-27,86,100,85.8,A
+STU-1121,Rahul Sen,10-B,Mathematics,2024-25,89,100,86.3,A
+STU-1122,Arjun Bose,11-A,Mathematics,2024-25,85,100,84.2,A
+STU-1123,Aarav Das,12-A,English,2025-26,96,100,78.5,A+
+STU-1124,Kavya Das,10-B,Science,2024-25,74,100,88.8,B
+STU-1125,Manish Pillai,11-A,Social Studies,2024-25,89,100,83.2,A
+STU-1126,Manish Iyer,12-A,Mathematics,2026-27,76,100,89.3,B+
+STU-1127,Karan Patel,10-B,Science,2026-27,87,100,79.9,A
+STU-1128,Karan Rao,11-B,English,2025-26,77,100,89.4,B+
+STU-1129,Harsh Bose,12-A,Computer Science,2025-26,88,100,80.5,A
+STU-1130,Vikram Iyer,11-A,English,2024-25,54,100,88.5,D
+STU-1131,Rohan Bose,11-A,Social Studies,2025-26,91,100,99.1,A+
+STU-1132,Karan Joshi,11-A,Mathematics,2024-25,91,100,84.6,A+
+STU-1133,Kavya Menon,11-B,Social Studies,2024-25,85,100,81.7,A
+STU-1134,Harsh Sen,10-B,Science,2026-27,64,100,100.0,C
+STU-1135,Divya Verma,10-B,Computer Science,2024-25,67,100,78.9,C+
+STU-1136,Vikram Rao,12-B,English,2026-27,64,100,79.4,C
+STU-1137,Aditi Das,10-B,Computer Science,2025-26,83,100,83.7,A
+STU-1138,Rohan Gupta,10-B,Mathematics,2024-25,67,100,87.5,C+
+STU-1139,Manish Reddy,11-A,Social Studies,2024-25,59,100,90.0,D
+STU-1140,Rohan Reddy,12-B,Social Studies,2026-27,94,100,90.6,A+
+STU-1141,Aarav Mehta,11-A,Social Studies,2025-26,91,100,88.4,A+
+STU-1142,Devika Pillai,10-B,Social Studies,2024-25,92,100,97.3,A+
+STU-1143,Karan Mehta,12-B,Computer Science,2026-27,56,100,86.1,D
+STU-1144,Shruti Mehta,11-B,Mathematics,2024-25,52,100,98.4,D
+STU-1145,Riya Kapoor,10-B,Social Studies,2025-26,93,100,87.1,A+
+STU-1146,Riya Gupta,10-A,Computer Science,2025-26,76,100,97.4,B+
+STU-1147,Nikhil Shah,11-B,English,2025-26,74,100,92.9,B
+STU-1148,Divya Gupta,11-B,English,2026-27,98,100,74.9,A+
+STU-1149,Ananya Shah,12-B,Science,2024-25,76,100,87.6,B+
+STU-1150,Nikhil Gupta,11-B,Mathematics,2024-25,84,100,82.6,A
+STU-1151,Shruti Reddy,10-A,Science,2026-27,73,100,83.7,B
+STU-1152,Meera Rao,10-A,Computer Science,2026-27,77,100,99.3,B+
+STU-1153,Arjun Sen,12-A,Computer Science,2024-25,91,100,87.0,A+
+STU-1154,Pooja Reddy,10-B,Science,2026-27,100,100,88.2,A+
+STU-1155,Sneha Sharma,12-B,English,2026-27,84,100,85.7,A
+STU-1156,Siddharth Nair,12-A,Computer Science,2025-26,86,100,77.3,A
+STU-1157,Manish Pillai,10-A,English,2026-27,76,100,89.0,B+
+STU-1158,Vikram Sen,10-B,English,2026-27,64,100,80.1,C
+STU-1159,Aditi Sen,11-A,Computer Science,2024-25,62,100,83.4,C
+STU-1160,Pooja Nair,11-B,Science,2025-26,97,100,83.6,A+
+STU-1161,Ananya Sen,12-B,Science,2025-26,95,100,84.6,A+
+STU-1162,Sneha Mehta,12-B,English,2026-27,100,100,95.3,A+
+STU-1163,Pooja Kulkarni,12-B,Mathematics,2024-25,73,100,94.1,B
+STU-1164,Priya Kulkarni,11-A,Science,2024-25,74,100,95.0,B
+STU-1165,Nikhil Joshi,10-A,Computer Science,2024-25,87,100,84.6,A
+STU-1166,Devika Kapoor,12-A,English,2026-27,73,100,95.3,B
+STU-1167,Tara Das,11-A,English,2026-27,93,100,100.0,A+
+STU-1168,Kavya Singh,10-A,Science,2024-25,75,100,86.8,B+
+STU-1169,Sneha Shah,10-B,Computer Science,2024-25,80,100,92.9,A
+STU-1170,Ananya Kulkarni,10-A,Mathematics,2024-25,42,100,81.0,F
+STU-1171,Kavya Shah,11-B,Computer Science,2026-27,97,100,84.9,A+
+STU-1172,Rohan Nair,10-A,Mathematics,2024-25,71,100,86.5,B
+STU-1173,Priya Sharma,10-B,Social Studies,2024-25,61,100,77.1,C
+STU-1174,Harsh Das,12-B,Computer Science,2024-25,91,100,89.8,A+
+STU-1175,Tara Patel,12-A,Social Studies,2026-27,89,100,94.7,A
+STU-1176,Tara Kulkarni,11-B,English,2025-26,79,100,74.3,B+
+STU-1177,Aditi Nair,11-B,English,2024-25,77,100,87.9,B+
+STU-1178,Neha Verma,12-A,Mathematics,2024-25,68,100,93.9,C+
+STU-1179,Priya Verma,10-B,English,2026-27,68,100,99.6,C+
+STU-1180,Rohan Roy,12-A,English,2026-27,83,100,90.0,A
+STU-1181,Priya Rao,12-B,English,2026-27,91,100,81.6,A+
+STU-1182,Divya Verma,12-A,English,2026-27,76,100,86.1,B+
+STU-1183,Aarav Gupta,11-A,Science,2024-25,55,100,91.0,D
+STU-1184,Neha Shah,11-B,Mathematics,2024-25,77,100,85.8,B+
+STU-1185,Devika Roy,11-A,Social Studies,2026-27,97,100,86.2,A+
+STU-1186,Pooja Patel,10-A,Science,2026-27,73,100,97.0,B
+STU-1187,Divya Bose,12-A,Science,2025-26,92,100,80.8,A+
+STU-1188,Sneha Patel,11-B,Mathematics,2025-26,81,100,93.4,A
+STU-1189,Neha Kapoor,12-B,Mathematics,2024-25,73,100,100.0,B
+STU-1190,Devika Singh,11-A,Social Studies,2026-27,84,100,84.0,A
+STU-1191,Vikram Das,12-B,Mathematics,2024-25,88,100,90.2,A
+STU-1192,Devika Sharma,11-B,Science,2025-26,80,100,84.8,A
+STU-1193,Arjun Gupta,12-A,Mathematics,2026-27,79,100,93.8,B+
+STU-1194,Meera Menon,12-B,Science,2026-27,65,100,84.8,C+
+STU-1195,Kavya Iyer,10-B,Science,2025-26,81,100,84.5,A
+STU-1196,Karan Joshi,10-A,Computer Science,2025-26,73,100,85.7,B
+STU-1197,Karan Singh,10-B,Computer Science,2024-25,97,100,92.2,A+
+STU-1198,Riya Pillai,12-A,English,2024-25,84,100,93.7,A
+STU-1199,Tara Mehta,12-A,Science,2025-26,71,100,94.8,B
+STU-1200,Riya Patel,11-B,Science,2024-25,69,100,88.3,C+
+STU-1201,Tara Sharma,12-A,English,2024-25,62,100,100.0,C
+STU-1202,Arjun Singh,11-A,English,2025-26,78,100,79.4,B+
+STU-1203,Nikhil Shah,12-A,English,2024-25,77,100,89.6,B+
+STU-1204,Divya Patel,10-A,English,2026-27,62,100,79.3,C
+STU-1205,Siddharth Menon,12-B,Social Studies,2024-25,78,100,91.0,B+
+STU-1206,Priya Rao,12-B,English,2024-25,90,100,85.9,A+
+STU-1207,Devika Kulkarni,11-B,English,2024-25,53,100,93.0,D
+STU-1208,Harsh Roy,11-A,Social Studies,2024-25,69,100,85.8,C+
+STU-1209,Vikram Menon,12-B,Science,2025-26,86,100,78.2,A
+STU-1210,Divya Joshi,10-B,Science,2026-27,83,100,83.3,A
+STU-1211,Aditi Kapoor,12-B,Social Studies,2024-25,71,100,89.9,B
+STU-1212,Riya Shah,10-A,Mathematics,2024-25,59,100,88.0,D
+STU-1213,Ananya Kulkarni,12-B,Computer Science,2025-26,68,100,77.2,C+
+STU-1214,Pooja Bose,10-A,Science,2024-25,88,100,98.3,A
+STU-1215,Manish Joshi,12-A,Science,2026-27,83,100,83.7,A
+STU-1216,Manish Mehta,10-B,Mathematics,2025-26,66,100,100.0,C+
+STU-1217,Tara Pillai,12-B,English,2024-25,66,100,91.7,C+
+STU-1218,Riya Joshi,10-B,English,2025-26,68,100,92.6,C+
+STU-1219,Sneha Joshi,11-B,Computer Science,2026-27,74,100,96.4,B
+STU-1220,Vikram Roy,12-B,Mathematics,2024-25,83,100,88.0,A
+STU-1221,Sneha Mehta,11-B,English,2026-27,96,100,93.7,A+
+STU-1222,Devika Menon,12-B,Science,2026-27,73,100,91.1,B
+STU-1223,Vikram Reddy,12-B,Mathematics,2025-26,85,100,83.8,A
+STU-1224,Neha Bose,10-A,English,2024-25,86,100,84.5,A
+STU-1225,Ananya Nair,11-A,Mathematics,2025-26,86,100,91.8,A
+STU-1226,Manish Sharma,12-A,Computer Science,2024-25,97,100,95.2,A+
+STU-1227,Neha Das,12-A,Social Studies,2025-26,76,100,88.8,B+
+STU-1228,Devika Verma,11-B,Social Studies,2024-25,69,100,94.6,C+
+STU-1229,Meera Reddy,12-A,Science,2024-25,92,100,87.1,A+
+STU-1230,Rohan Bose,10-B,Science,2025-26,89,100,88.8,A
+STU-1231,Siddharth Iyer,11-A,English,2025-26,57,100,83.9,D
+STU-1232,Manish Das,10-A,English,2025-26,65,100,82.6,C+
+STU-1233,Aarav Kulkarni,11-A,Computer Science,2024-25,72,100,96.5,B
+STU-1234,Aditi Iyer,12-A,Science,2024-25,61,100,88.2,C
+STU-1235,Devika Nair,11-B,Social Studies,2026-27,78,100,98.4,B+
+STU-1236,Siddharth Verma,10-A,English,2024-25,73,100,84.3,B
+STU-1237,Devika Singh,12-A,Science,2026-27,95,100,85.7,A+
+STU-1238,Priya Pillai,11-B,Computer Science,2025-26,77,100,86.7,B+
+STU-1239,Aarav Bose,11-B,Mathematics,2024-25,100,100,80.2,A+
+STU-1240,Manish Shah,10-B,English,2025-26,81,100,87.9,A
+STU-1241,Rohan Reddy,11-B,Social Studies,2025-26,74,100,91.1,B
+STU-1242,Siddharth Patel,12-A,Computer Science,2024-25,82,100,80.7,A
+STU-1243,Pooja Sen,11-B,English,2025-26,58,100,99.4,D
+STU-1244,Kabir Bose,12-A,Science,2024-25,65,100,77.2,C+
+STU-1245,Rohan Roy,12-B,Social Studies,2026-27,73,100,91.2,B
+STU-1246,Manish Sharma,10-A,English,2026-27,59,100,84.3,D
+STU-1247,Pooja Sharma,10-B,Mathematics,2026-27,84,100,74.8,A
+STU-1248,Ananya Nair,12-B,English,2024-25,74,100,88.2,B
+STU-1249,Siddharth Menon,11-B,Social Studies,2026-27,86,100,98.6,A
+STU-1250,Rahul Shah,10-B,Science,2024-25,76,100,93.6,B+
+STU-1251,Arjun Reddy,10-A,Mathematics,2025-26,60,100,80.8,C
+STU-1252,Kavya Das,11-B,Computer Science,2025-26,74,100,82.3,B
+STU-1253,Rahul Kulkarni,10-B,Science,2026-27,97,100,91.2,A+
+STU-1254,Harsh Rao,11-A,Computer Science,2025-26,55,100,86.5,D
+STU-1255,Rahul Menon,10-A,Social Studies,2025-26,80,100,96.5,A
+STU-1256,Karan Singh,12-A,Computer Science,2026-27,79,100,100.0,B+
+STU-1257,Kavya Patel,11-B,English,2024-25,63,100,80.3,C
+STU-1258,Rahul Reddy,12-A,Science,2026-27,90,100,76.9,A+
+STU-1259,Siddharth Verma,12-B,English,2025-26,67,100,88.2,C+
+STU-1260,Aditi Pillai,11-A,Computer Science,2025-26,85,100,90.6,A
+STU-1261,Karan Verma,10-B,Computer Science,2025-26,83,100,87.0,A
+STU-1262,Kabir Joshi,10-A,Social Studies,2026-27,74,100,100.0,B
+STU-1263,Devika Patel,12-A,Mathematics,2026-27,64,100,89.3,C
+STU-1264,Meera Iyer,12-A,English,2025-26,79,100,87.1,B+
+STU-1265,Sneha Rao,12-B,Mathematics,2026-27,80,100,90.3,A
+STU-1266,Rahul Joshi,10-A,Mathematics,2026-27,67,100,77.7,C+
+STU-1267,Sneha Singh,10-A,Computer Science,2025-26,94,100,100.0,A+
+STU-1268,Shruti Sen,12-B,Mathematics,2025-26,73,100,87.6,B
+STU-1269,Divya Shah,10-B,Mathematics,2024-25,95,100,78.3,A+
+STU-1270,Shruti Das,10-B,Computer Science,2024-25,97,100,85.7,A+
+STU-1271,Devika Gupta,10-B,Social Studies,2024-25,90,100,76.1,A+
+STU-1272,Sneha Iyer,11-B,Computer Science,2026-27,84,100,89.9,A
+STU-1273,Divya Kapoor,11-B,Computer Science,2024-25,85,100,93.6,A
+STU-1274,Aarav Mehta,10-B,Science,2025-26,67,100,86.1,C+
+STU-1275,Ananya Nair,10-B,Mathematics,2025-26,55,100,96.6,D
+STU-1276,Rohan Menon,12-B,Computer Science,2025-26,69,100,88.6,C+
+STU-1277,Neha Bose,10-A,Social Studies,2026-27,84,100,77.3,A
+STU-1278,Manish Roy,11-A,Mathematics,2026-27,77,100,88.5,B+
+STU-1279,Devika Nair,12-A,Computer Science,2025-26,74,100,83.7,B
+STU-1280,Ananya Kulkarni,11-A,Mathematics,2025-26,76,100,87.7,B+
+STU-1281,Kabir Sharma,10-A,Science,2025-26,53,100,96.5,D
+STU-1282,Neha Verma,11-B,Science,2025-26,96,100,89.8,A+
+STU-1283,Aarav Patel,11-A,Science,2026-27,80,100,97.9,A
+STU-1284,Manish Singh,12-A,English,2024-25,70,100,82.0,B
+STU-1285,Shruti Shah,12-B,English,2026-27,95,100,97.9,A+
+STU-1286,Aditi Sharma,10-A,Social Studies,2025-26,57,100,94.7,D
+STU-1287,Neha Shah,11-B,Social Studies,2024-25,82,100,93.3,A
+STU-1288,Harsh Singh,12-B,Science,2024-25,86,100,89.9,A
+STU-1289,Arjun Shah,11-A,English,2026-27,68,100,89.2,C+
+STU-1290,Riya Reddy,11-B,Mathematics,2026-27,100,100,84.5,A+
+STU-1291,Priya Reddy,10-B,Social Studies,2024-25,68,100,84.0,C+
+STU-1292,Kabir Iyer,10-A,Computer Science,2024-25,83,100,94.9,A
+STU-1293,Aditi Gupta,12-B,Computer Science,2024-25,81,100,85.8,A
+STU-1294,Devika Sen,10-B,Science,2025-26,90,100,88.4,A+
+STU-1295,Pooja Kulkarni,12-B,Social Studies,2026-27,65,100,82.3,C+
+STU-1296,Vikram Bose,12-B,English,2026-27,83,100,83.5,A
+STU-1297,Ananya Shah,10-A,Social Studies,2026-27,72,100,84.6,B
+STU-1298,Harsh Bose,12-B,English,2026-27,68,100,96.5,C+
+STU-1299,Devika Joshi,12-B,Science,2025-26,84,100,85.3,A
+STU-1300,Pooja Das,12-B,Science,2026-27,85,100,93.8,A
+STU-1301,Riya Shah,10-A,Science,2024-25,94,100,92.1,A+
+STU-1302,Harsh Joshi,11-A,Computer Science,2026-27,81,100,94.2,A
+STU-1303,Priya Gupta,12-A,Science,2026-27,71,100,95.8,B
+STU-1304,Pooja Sen,12-B,Mathematics,2024-25,72,100,98.4,B
+STU-1305,Kabir Sharma,11-A,Computer Science,2026-27,84,100,95.0,A
+STU-1306,Aditi Gupta,11-A,Mathematics,2024-25,89,100,96.4,A
+STU-1307,Rahul Roy,11-A,Mathematics,2024-25,71,100,88.8,B
+STU-1308,Tara Bose,10-B,Mathematics,2024-25,100,100,81.7,A+
+STU-1309,Rohan Sharma,10-A,Computer Science,2024-25,65,100,88.5,C+
+STU-1310,Manish Reddy,11-A,Mathematics,2026-27,53,100,97.6,D
+STU-1311,Kabir Verma,11-B,Computer Science,2026-27,70,100,94.2,B
+STU-1312,Shruti Sen,10-B,Social Studies,2024-25,69,100,91.6,C+
+STU-1313,Nikhil Kapoor,11-A,Computer Science,2025-26,75,100,83.2,B+
+STU-1314,Pooja Roy,12-A,Social Studies,2026-27,74,100,87.5,B
+STU-1315,Divya Kulkarni,12-B,Social Studies,2025-26,85,100,85.7,A
+STU-1316,Devika Joshi,10-B,English,2024-25,54,100,85.2,D
+STU-1317,Siddharth Shah,12-B,English,2024-25,68,100,89.8,C+
+STU-1318,Sneha Pillai,10-B,Computer Science,2026-27,73,100,98.5,B
+STU-1319,Aditi Bose,10-A,English,2024-25,84,100,86.2,A
+STU-1320,Kavya Singh,12-A,English,2025-26,67,100,86.2,C+
+STU-1321,Meera Rao,10-B,Computer Science,2024-25,88,100,92.6,A
+STU-1322,Karan Rao,11-A,Mathematics,2026-27,88,100,89.2,A
+STU-1323,Neha Gupta,10-A,Social Studies,2025-26,54,100,100.0,D
+STU-1324,Meera Kapoor,11-A,Mathematics,2025-26,87,100,81.1,A
+STU-1325,Manish Iyer,11-B,Social Studies,2026-27,87,100,88.3,A
+STU-1326,Priya Patel,11-A,Social Studies,2024-25,78,100,88.0,B+
+STU-1327,Kavya Bose,11-A,Social Studies,2024-25,73,100,94.2,B
+STU-1328,Rohan Reddy,10-B,Science,2024-25,79,100,99.8,B+
+STU-1329,Aarav Reddy,10-B,Science,2024-25,74,100,90.6,B
+STU-1330,Rahul Sen,12-A,Science,2025-26,68,100,84.4,C+
+STU-1331,Riya Gupta,12-A,Social Studies,2026-27,76,100,84.2,B+
+STU-1332,Ananya Sen,12-B,English,2025-26,100,100,89.9,A+
+STU-1333,Aarav Roy,12-A,English,2025-26,52,100,89.2,D
+STU-1334,Vikram Nair,10-B,Social Studies,2026-27,59,100,90.8,D
+STU-1335,Vikram Pillai,11-A,Computer Science,2024-25,76,100,97.4,B+
+STU-1336,Riya Verma,12-B,Science,2024-25,72,100,83.7,B
+STU-1337,Aarav Kulkarni,10-B,English,2025-26,47,100,90.8,F
+STU-1338,Vikram Nair,11-A,Mathematics,2026-27,61,100,91.5,C
+STU-1339,Neha Verma,10-B,Mathematics,2025-26,76,100,94.1,B+
+STU-1340,Nikhil Menon,11-A,Mathematics,2026-27,49,100,81.9,F
+STU-1341,Riya Joshi,10-A,Social Studies,2025-26,80,100,91.7,A
+STU-1342,Rahul Singh,10-B,English,2024-25,100,100,97.3,A+
+STU-1343,Kabir Iyer,12-B,English,2024-25,58,100,86.3,D
+STU-1344,Manish Kapoor,12-A,Mathematics,2026-27,91,100,83.1,A+
+STU-1345,Manish Singh,11-B,Science,2024-25,82,100,93.0,A
+STU-1346,Devika Nair,11-B,Mathematics,2026-27,75,100,82.2,B+
+STU-1347,Aditi Reddy,11-B,Mathematics,2025-26,62,100,86.9,C
+STU-1348,Sneha Pillai,12-B,English,2025-26,77,100,83.3,B+
+STU-1349,Aarav Kapoor,10-B,English,2025-26,88,100,85.1,A
+STU-1350,Shruti Nair,12-B,Computer Science,2024-25,98,100,100.0,A+
+STU-1351,Divya Sen,11-A,Computer Science,2025-26,71,100,86.6,B
+STU-1352,Rohan Rao,10-B,Science,2025-26,83,100,97.6,A
+STU-1353,Vikram Rao,10-A,Science,2024-25,69,100,93.5,C+
+STU-1354,Divya Mehta,12-A,English,2024-25,86,100,95.0,A
+STU-1355,Devika Singh,12-B,Science,2025-26,80,100,74.8,A
+STU-1356,Vikram Pillai,11-B,Social Studies,2024-25,95,100,79.1,A+
+STU-1357,Riya Patel,12-B,Mathematics,2025-26,57,100,86.1,D
+STU-1358,Rahul Sharma,11-B,Social Studies,2025-26,74,100,80.1,B
+STU-1359,Karan Mehta,11-A,English,2024-25,100,100,92.1,A+
+STU-1360,Aditi Iyer,12-A,Mathematics,2025-26,88,100,99.7,A
+STU-1361,Arjun Joshi,10-A,Social Studies,2024-25,87,100,88.7,A
+STU-1362,Siddharth Verma,11-A,English,2024-25,86,100,95.5,A
+STU-1363,Devika Sharma,12-B,Mathematics,2025-26,64,100,88.8,C
+STU-1364,Vikram Mehta,11-B,Mathematics,2024-25,77,100,79.2,B+
+STU-1365,Nikhil Kulkarni,12-A,Mathematics,2024-25,73,100,95.8,B
+STU-1366,Pooja Patel,12-A,Mathematics,2025-26,79,100,86.2,B+
+STU-1367,Priya Verma,10-A,Mathematics,2026-27,76,100,87.5,B+
+STU-1368,Kavya Pillai,11-B,Computer Science,2024-25,64,100,97.3,C
+STU-1369,Sneha Verma,11-B,Computer Science,2024-25,77,100,91.0,B+
+STU-1370,Riya Reddy,10-B,Mathematics,2025-26,73,100,88.2,B
+STU-1371,Arjun Patel,12-B,Mathematics,2026-27,80,100,91.7,A
+STU-1372,Rahul Gupta,11-A,Science,2026-27,97,100,95.8,A+
+STU-1373,Siddharth Roy,11-B,Science,2025-26,88,100,98.2,A
+STU-1374,Vikram Mehta,11-A,Science,2025-26,72,100,87.4,B
+STU-1375,Sneha Verma,10-B,Mathematics,2026-27,88,100,90.9,A
+STU-1376,Shruti Rao,11-A,English,2025-26,68,100,90.4,C+
+STU-1377,Aditi Iyer,11-B,Social Studies,2024-25,75,100,92.1,B+
+STU-1378,Karan Verma,12-A,Science,2024-25,69,100,73.5,C+
+STU-1379,Nikhil Singh,12-B,Social Studies,2024-25,76,100,87.1,B+
+STU-1380,Riya Roy,10-A,English,2024-25,79,100,89.2,B+
+STU-1381,Siddharth Kapoor,12-A,Mathematics,2024-25,78,100,79.4,B+
+STU-1382,Karan Iyer,11-B,Mathematics,2025-26,67,100,91.3,C+
+STU-1383,Kavya Das,10-B,Computer Science,2025-26,89,100,91.8,A
+STU-1384,Rohan Joshi,10-B,English,2024-25,84,100,93.6,A
+STU-1385,Rohan Joshi,11-B,Science,2024-25,68,100,80.9,C+
+STU-1386,Priya Rao,12-A,English,2024-25,61,100,82.8,C
+STU-1387,Aditi Verma,12-B,Mathematics,2024-25,63,100,90.7,C
+STU-1388,Sneha Reddy,12-B,Science,2024-25,74,100,93.4,B
+STU-1389,Aarav Kapoor,11-A,Mathematics,2024-25,82,100,94.3,A
+STU-1390,Neha Reddy,10-A,Social Studies,2026-27,70,100,91.7,B
+STU-1391,Tara Verma,10-A,English,2025-26,81,100,77.2,A
+STU-1392,Nikhil Kapoor,10-B,Social Studies,2026-27,61,100,90.2,C
+STU-1393,Meera Roy,10-B,Mathematics,2026-27,87,100,91.3,A
+STU-1394,Kabir Rao,10-A,Social Studies,2026-27,89,100,96.8,A
+STU-1395,Aarav Sen,10-B,Social Studies,2024-25,58,100,100.0,D
+STU-1396,Harsh Reddy,11-B,Science,2025-26,58,100,91.8,D
+STU-1397,Meera Shah,10-A,Mathematics,2025-26,85,100,85.4,A
+STU-1398,Karan Singh,11-B,Science,2026-27,92,100,91.0,A+
+STU-1399,Riya Bose,11-B,Mathematics,2026-27,100,100,80.7,A+
+STU-1400,Devika Rao,11-A,English,2025-26,85,100,91.7,A
+STU-1401,Aarav Kapoor,11-B,Computer Science,2026-27,100,100,79.2,A+
+STU-1402,Riya Iyer,11-A,Computer Science,2024-25,90,100,97.2,A+
+STU-1403,Priya Reddy,10-B,Science,2025-26,71,100,80.2,B
+STU-1404,Shruti Nair,11-A,Science,2024-25,78,100,88.0,B+
+STU-1405,Shruti Bose,12-B,Science,2025-26,56,100,94.7,D
+STU-1406,Neha Sen,11-A,Computer Science,2024-25,96,100,90.7,A+
+STU-1407,Rahul Reddy,11-A,Social Studies,2025-26,63,100,99.5,C
+STU-1408,Shruti Kapoor,12-B,Social Studies,2024-25,82,100,86.8,A
+STU-1409,Arjun Pillai,12-A,Science,2024-25,66,100,79.3,C+
+STU-1410,Kavya Reddy,12-B,English,2026-27,100,100,79.5,A+
+STU-1411,Riya Roy,12-B,Social Studies,2026-27,75,100,88.7,B+
+STU-1412,Karan Iyer,12-A,Science,2026-27,69,100,81.0,C+
+STU-1413,Manish Shah,12-A,Social Studies,2026-27,67,100,85.8,C+
+STU-1414,Divya Rao,12-A,Social Studies,2024-25,91,100,99.9,A+
+STU-1415,Aditi Joshi,11-B,Mathematics,2024-25,91,100,98.7,A+
+STU-1416,Devika Das,11-A,Social Studies,2024-25,89,100,80.2,A
+STU-1417,Nikhil Nair,12-B,Social Studies,2026-27,69,100,95.7,C+
+STU-1418,Pooja Bose,12-B,Science,2025-26,85,100,91.0,A
+STU-1419,Pooja Pillai,10-A,English,2024-25,79,100,84.4,B+
+STU-1420,Rohan Sen,12-A,Social Studies,2026-27,54,100,88.6,D
+STU-1421,Nikhil Rao,10-A,Computer Science,2025-26,67,100,90.1,C+
+STU-1422,Priya Pillai,11-A,Social Studies,2026-27,69,100,83.1,C+
+STU-1423,Riya Singh,10-A,Computer Science,2024-25,77,100,77.9,B+
+STU-1424,Divya Kulkarni,11-B,Computer Science,2025-26,75,100,76.5,B+
+STU-1425,Tara Sharma,11-B,Computer Science,2026-27,85,100,72.8,A
+STU-1426,Sneha Mehta,12-A,Mathematics,2024-25,67,100,82.3,C+
+STU-1427,Neha Iyer,11-B,English,2025-26,82,100,81.8,A
+STU-1428,Karan Patel,11-A,Science,2026-27,100,100,85.3,A+
+STU-1429,Arjun Roy,12-A,Science,2026-27,57,100,92.4,D
+STU-1430,Manish Iyer,10-A,Science,2025-26,72,100,94.4,B
+STU-1431,Pooja Mehta,12-A,Social Studies,2025-26,91,100,94.3,A+
+STU-1432,Priya Roy,10-A,Social Studies,2024-25,85,100,82.1,A
+STU-1433,Ananya Kapoor,11-A,Social Studies,2026-27,58,100,89.2,D
+STU-1434,Arjun Mehta,12-A,Science,2024-25,54,100,84.1,D
+STU-1435,Divya Rao,11-B,Science,2026-27,83,100,79.6,A
+STU-1436,Manish Pillai,12-A,English,2026-27,90,100,83.5,A+
+STU-1437,Devika Mehta,11-B,English,2025-26,62,100,85.7,C
+STU-1438,Neha Kapoor,12-B,Computer Science,2025-26,68,100,93.8,C+
+STU-1439,Ananya Kulkarni,10-A,Social Studies,2025-26,94,100,89.5,A+
+STU-1440,Harsh Sen,10-B,Mathematics,2025-26,89,100,82.6,A
+STU-1441,Arjun Singh,11-A,English,2026-27,85,100,84.7,A
+STU-1442,Devika Pillai,10-B,Social Studies,2025-26,60,100,100.0,C
+STU-1443,Neha Iyer,12-A,Computer Science,2024-25,78,100,84.2,B+
+STU-1444,Vikram Singh,10-A,Computer Science,2025-26,83,100,90.5,A
+STU-1445,Vikram Nair,10-A,English,2025-26,65,100,84.1,C+
+STU-1446,Shruti Verma,12-A,English,2026-27,59,100,87.7,D
+STU-1447,Aarav Mehta,10-A,Science,2025-26,88,100,100.0,A
+STU-1448,Divya Kulkarni,10-A,Mathematics,2026-27,80,100,86.5,A
+STU-1449,Karan Rao,11-B,Mathematics,2024-25,83,100,92.5,A
+STU-1450,Priya Nair,10-A,Social Studies,2026-27,89,100,86.8,A
+STU-1451,Aditi Kapoor,11-B,Computer Science,2024-25,82,100,76.1,A
+STU-1452,Arjun Menon,10-A,English,2026-27,67,100,85.5,C+
+STU-1453,Arjun Singh,10-B,Science,2024-25,72,100,81.0,B
+STU-1454,Shruti Reddy,12-A,Computer Science,2026-27,62,100,92.4,C
+STU-1455,Devika Mehta,11-A,English,2026-27,81,100,77.6,A
+STU-1456,Kabir Mehta,12-B,Social Studies,2025-26,80,100,100.0,A
+STU-1457,Nikhil Sharma,12-A,English,2026-27,76,100,92.8,B+
+STU-1458,Aarav Joshi,10-A,Social Studies,2025-26,69,100,100.0,C+
+STU-1459,Divya Patel,12-A,Social Studies,2025-26,71,100,93.6,B
+STU-1460,Karan Verma,11-B,Social Studies,2025-26,75,100,83.1,B+
+STU-1461,Sneha Gupta,10-A,Computer Science,2024-25,77,100,92.6,B+
+STU-1462,Meera Roy,12-A,English,2025-26,82,100,85.8,A
+STU-1463,Aditi Verma,11-B,English,2025-26,64,100,100.0,C
+STU-1464,Sneha Mehta,11-A,Mathematics,2026-27,62,100,86.2,C
+STU-1465,Manish Sharma,12-A,Science,2025-26,80,100,99.2,A
+STU-1466,Tara Verma,11-A,English,2025-26,72,100,79.1,B
+STU-1467,Kavya Kapoor,11-A,Computer Science,2024-25,60,100,87.8,C
+STU-1468,Rahul Pillai,11-A,Mathematics,2024-25,80,100,100.0,A
+STU-1469,Neha Sen,12-A,Mathematics,2024-25,70,100,87.6,B
+STU-1470,Meera Joshi,10-B,Mathematics,2026-27,60,100,90.6,C
+STU-1471,Sneha Iyer,10-B,English,2024-25,65,100,88.8,C+
+STU-1472,Rahul Patel,11-B,English,2025-26,80,100,100.0,A
+STU-1473,Vikram Reddy,11-B,Science,2024-25,90,100,87.6,A+
+STU-1474,Devika Das,10-A,Computer Science,2026-27,73,100,93.0,B
+STU-1475,Priya Bose,10-A,Computer Science,2024-25,95,100,100.0,A+
+STU-1476,Nikhil Sen,12-B,Social Studies,2026-27,77,100,97.4,B+
+STU-1477,Manish Nair,12-B,Computer Science,2025-26,94,100,95.5,A+
+STU-1478,Aditi Mehta,10-A,Computer Science,2025-26,88,100,69.8,A
+STU-1479,Shruti Rao,12-B,Computer Science,2025-26,75,100,86.3,B+
+STU-1480,Devika Roy,10-A,Mathematics,2025-26,89,100,89.5,A
+STU-1481,Nikhil Nair,11-B,Social Studies,2024-25,74,100,87.7,B
+STU-1482,Divya Patel,12-A,Computer Science,2024-25,82,100,80.4,A
+STU-1483,Shruti Mehta,10-B,Computer Science,2025-26,98,100,84.5,A+
+STU-1484,Vikram Pillai,12-A,Mathematics,2024-25,72,100,78.5,B
+STU-1485,Divya Sharma,12-A,Mathematics,2026-27,81,100,82.6,A
+STU-1486,Nikhil Bose,12-B,English,2025-26,83,100,87.4,A
+STU-1487,Aditi Nair,10-A,Mathematics,2026-27,86,100,87.2,A
+STU-1488,Pooja Pillai,11-A,Mathematics,2024-25,90,100,84.0,A+
+STU-1489,Meera Kulkarni,12-A,Science,2024-25,79,100,91.5,B+
+STU-1490,Kavya Gupta,11-A,English,2024-25,76,100,92.5,B+
+STU-1491,Devika Verma,11-B,Social Studies,2024-25,73,100,86.3,B
+STU-1492,Siddharth Gupta,12-B,Computer Science,2024-25,91,100,83.7,A+
+STU-1493,Arjun Menon,12-B,Computer Science,2025-26,90,100,90.6,A+
+STU-1494,Riya Nair,10-A,Science,2024-25,73,100,78.3,B
+STU-1495,Tara Iyer,10-A,English,2024-25,65,100,76.0,C+
+STU-1496,Aarav Kulkarni,11-A,Computer Science,2024-25,100,100,83.0,A+
+STU-1497,Devika Singh,12-B,Science,2025-26,100,100,82.2,A+
+STU-1498,Kavya Kapoor,11-B,Computer Science,2026-27,55,100,94.0,D
+STU-1499,Manish Iyer,12-B,Science,2026-27,61,100,84.6,C
+STU-1500,Rohan Singh,12-B,English,2026-27,83,100,83.4,A
+STU-1501,Tara Mehta,10-B,Computer Science,2025-26,81,100,93.2,A
+STU-1502,Ananya Nair,10-B,English,2025-26,79,100,92.5,B+
+STU-1503,Nikhil Reddy,12-B,Social Studies,2026-27,68,100,79.9,C+
+STU-1504,Kavya Patel,10-A,Computer Science,2025-26,68,100,87.1,C+
+STU-1505,Vikram Shah,12-A,Science,2024-25,65,100,85.8,C+
+STU-1506,Riya Nair,11-B,Social Studies,2026-27,76,100,85.8,B+
+STU-1507,Aarav Patel,11-A,English,2026-27,90,100,75.1,A+
+STU-1508,Pooja Sharma,10-B,Social Studies,2024-25,76,100,86.3,B+
+STU-1509,Rahul Verma,10-B,English,2025-26,84,100,81.3,A
+STU-1510,Siddharth Bose,10-B,Science,2026-27,78,100,95.2,B+
+STU-1511,Ananya Nair,12-A,Mathematics,2025-26,91,100,75.6,A+
+STU-1512,Nikhil Sen,12-A,Social Studies,2024-25,64,100,98.5,C
+STU-1513,Devika Bose,12-B,Science,2025-26,82,100,88.1,A
+STU-1514,Tara Reddy,11-A,Computer Science,2024-25,96,100,94.4,A+
+STU-1515,Kavya Singh,11-A,Science,2025-26,68,100,88.1,C+
+STU-1516,Shruti Joshi,11-A,Science,2024-25,79,100,81.1,B+
+STU-1517,Ananya Das,12-A,Science,2025-26,73,100,88.1,B
+STU-1518,Shruti Rao,11-A,English,2026-27,89,100,92.3,A
+STU-1519,Divya Iyer,10-A,Science,2024-25,74,100,75.9,B
+STU-1520,Kavya Mehta,11-A,Computer Science,2025-26,92,100,89.1,A+
+STU-1521,Arjun Iyer,12-B,Computer Science,2024-25,77,100,90.8,B+
+STU-1522,Aditi Reddy,10-B,Mathematics,2026-27,91,100,90.4,A+
+STU-1523,Tara Bose,12-B,Mathematics,2026-27,68,100,98.1,C+
+STU-1524,Aditi Sen,12-B,Social Studies,2025-26,88,100,89.1,A
+STU-1525,Harsh Roy,10-B,Science,2025-26,84,100,86.0,A
+STU-1526,Divya Nair,10-A,Computer Science,2024-25,70,100,84.9,B
+STU-1527,Nikhil Sharma,11-B,English,2025-26,76,100,95.5,B+
+STU-1528,Divya Nair,10-B,Science,2025-26,74,100,85.2,B
+STU-1529,Siddharth Gupta,10-A,English,2026-27,90,100,95.6,A+
+STU-1530,Arjun Reddy,10-B,Computer Science,2026-27,72,100,100.0,B
+STU-1531,Shruti Bose,10-A,English,2026-27,74,100,84.0,B
+STU-1532,Divya Verma,11-A,English,2026-27,92,100,95.6,A+
+STU-1533,Shruti Iyer,10-B,English,2026-27,75,100,90.4,B+
+STU-1534,Kabir Patel,11-A,Social Studies,2024-25,79,100,93.7,B+
+STU-1535,Aditi Pillai,12-A,Social Studies,2026-27,67,100,74.3,C+
+STU-1536,Riya Kapoor,11-A,Science,2025-26,66,100,83.6,C+
+STU-1537,Tara Gupta,10-B,Social Studies,2025-26,64,100,84.2,C
+STU-1538,Kavya Mehta,12-A,Computer Science,2025-26,60,100,89.6,C
+STU-1539,Manish Gupta,12-A,Computer Science,2024-25,54,100,89.9,D
+STU-1540,Ananya Iyer,10-A,Social Studies,2025-26,66,100,89.0,C+
+STU-1541,Rohan Sen,10-A,Science,2024-25,99,100,93.7,A+
+STU-1542,Divya Verma,11-A,Mathematics,2026-27,62,100,80.8,C
+STU-1543,Devika Shah,11-A,Science,2024-25,80,100,88.4,A
+STU-1544,Ananya Sen,10-A,Mathematics,2024-25,75,100,92.5,B+
+STU-1545,Vikram Shah,11-A,Science,2024-25,86,100,100.0,A
+STU-1546,Ananya Shah,11-A,English,2024-25,78,100,69.3,B+
+STU-1547,Karan Shah,11-B,Science,2025-26,65,100,82.9,C+
+STU-1548,Priya Gupta,12-A,Social Studies,2025-26,93,100,94.7,A+
+STU-1549,Devika Iyer,10-A,Science,2025-26,68,100,100.0,C+
+STU-1550,Ananya Singh,10-B,Science,2025-26,93,100,93.6,A+
+STU-1551,Kabir Bose,11-B,Science,2026-27,50,100,88.3,D
+STU-1552,Rahul Menon,12-B,Mathematics,2024-25,93,100,94.9,A+
+STU-1553,Tara Singh,10-A,Science,2026-27,82,100,100.0,A
+STU-1554,Meera Sharma,10-B,Computer Science,2024-25,87,100,78.5,A
+STU-1555,Divya Roy,11-A,Mathematics,2024-25,90,100,94.3,A+
+STU-1556,Aarav Sharma,12-A,Social Studies,2025-26,92,100,93.0,A+
+STU-1557,Karan Iyer,11-A,Social Studies,2026-27,79,100,100.0,B+
+STU-1558,Meera Singh,12-A,Science,2024-25,89,100,82.5,A
+STU-1559,Pooja Das,12-B,Mathematics,2026-27,73,100,86.0,B
+STU-1560,Kavya Pillai,10-A,Social Studies,2026-27,80,100,76.0,A
+STU-1561,Rohan Shah,11-A,Science,2025-26,55,100,88.5,D
+STU-1562,Priya Menon,12-A,Science,2025-26,71,100,80.3,B
+STU-1563,Neha Menon,11-B,Computer Science,2026-27,94,100,87.5,A+
+STU-1564,Riya Menon,12-B,English,2024-25,100,100,88.1,A+
+STU-1565,Pooja Reddy,10-A,Science,2025-26,72,100,81.2,B
+STU-1566,Ananya Pillai,11-A,Social Studies,2026-27,70,100,88.5,B
+STU-1567,Shruti Sharma,12-A,Social Studies,2024-25,68,100,80.7,C+
+STU-1568,Ananya Verma,12-B,English,2025-26,80,100,96.1,A
+STU-1569,Aarav Roy,12-B,English,2025-26,80,100,96.4,A
+STU-1570,Pooja Rao,10-B,Mathematics,2024-25,86,100,89.0,A
+STU-1571,Priya Reddy,11-A,Science,2026-27,94,100,85.8,A+
+STU-1572,Ananya Pillai,12-A,Science,2025-26,71,100,89.0,B
+STU-1573,Siddharth Roy,12-B,Science,2026-27,80,100,92.2,A
+STU-1574,Rahul Nair,11-A,Mathematics,2025-26,72,100,86.2,B
+STU-1575,Siddharth Kulkarni,11-A,Science,2026-27,79,100,92.0,B+
+STU-1576,Kabir Kulkarni,10-A,Computer Science,2026-27,75,100,86.2,B+
+STU-1577,Karan Mehta,10-B,English,2026-27,73,100,75.9,B
+STU-1578,Divya Singh,10-B,English,2024-25,60,100,84.0,C
+STU-1579,Aditi Rao,10-A,English,2025-26,87,100,91.3,A
+STU-1580,Tara Singh,10-A,Mathematics,2026-27,74,100,83.8,B
+STU-1581,Kabir Kapoor,11-B,Computer Science,2025-26,63,100,86.2,C
+STU-1582,Kavya Roy,11-A,Mathematics,2025-26,75,100,85.1,B+
+STU-1583,Divya Sen,11-B,Science,2026-27,68,100,83.2,C+
+STU-1584,Harsh Roy,11-A,English,2025-26,59,100,94.5,D
+STU-1585,Shruti Reddy,12-B,Science,2025-26,78,100,89.5,B+
+STU-1586,Aditi Nair,10-A,Mathematics,2026-27,77,100,90.7,B+
+STU-1587,Vikram Kulkarni,12-A,English,2025-26,81,100,84.3,A
+STU-1588,Tara Kapoor,10-A,Social Studies,2026-27,76,100,79.1,B+
+STU-1589,Vikram Iyer,11-A,Social Studies,2026-27,59,100,92.3,D
+STU-1590,Neha Sharma,11-B,Mathematics,2024-25,68,100,86.3,C+
+STU-1591,Meera Menon,12-B,Science,2026-27,55,100,87.9,D
+STU-1592,Kavya Gupta,11-B,Computer Science,2024-25,95,100,74.7,A+
+STU-1593,Karan Sen,12-A,Social Studies,2026-27,74,100,100.0,B
+STU-1594,Aditi Nair,11-B,Computer Science,2025-26,72,100,67.7,B
+STU-1595,Ananya Mehta,12-B,Computer Science,2024-25,88,100,98.4,A
+STU-1596,Harsh Sen,10-A,Social Studies,2025-26,82,100,89.5,A
+STU-1597,Neha Nair,10-B,Mathematics,2024-25,79,100,78.7,B+
+STU-1598,Siddharth Menon,10-A,English,2025-26,88,100,94.6,A
+STU-1599,Kabir Pillai,10-A,English,2025-26,53,100,95.6,D
+STU-1600,Ananya Kapoor,10-B,Social Studies,2024-25,100,100,87.8,A+
+STU-1601,Shruti Gupta,10-B,Mathematics,2024-25,68,100,78.4,C+
+STU-1602,Divya Mehta,12-A,Social Studies,2026-27,83,100,81.4,A
+STU-1603,Aarav Sen,11-A,Science,2026-27,76,100,89.5,B+
+STU-1604,Pooja Reddy,11-B,Social Studies,2024-25,86,100,88.9,A
+STU-1605,Priya Bose,10-B,English,2025-26,71,100,84.8,B
+STU-1606,Meera Kulkarni,12-A,Social Studies,2025-26,74,100,96.2,B
+STU-1607,Shruti Pillai,11-A,English,2024-25,71,100,84.8,B
+STU-1608,Meera Sen,12-B,Science,2026-27,68,100,93.1,C+
+STU-1609,Karan Shah,10-A,Science,2025-26,73,100,87.5,B
+STU-1610,Riya Nair,10-B,English,2025-26,67,100,93.8,C+
+STU-1611,Riya Sharma,11-A,Science,2026-27,69,100,84.8,C+
+STU-1612,Manish Iyer,10-B,Mathematics,2024-25,84,100,93.4,A
+STU-1613,Karan Joshi,12-B,Social Studies,2026-27,77,100,99.3,B+
+STU-1614,Riya Das,11-A,Computer Science,2024-25,85,100,72.7,A
+STU-1615,Nikhil Mehta,10-B,English,2026-27,95,100,75.4,A+
+STU-1616,Riya Singh,12-B,Mathematics,2024-25,69,100,83.3,C+
+STU-1617,Aarav Mehta,10-B,Computer Science,2024-25,72,100,90.7,B
+STU-1618,Harsh Reddy,11-B,Social Studies,2025-26,93,100,93.5,A+
+STU-1619,Riya Nair,10-B,English,2024-25,88,100,83.0,A
+STU-1620,Pooja Gupta,11-A,Science,2026-27,95,100,88.1,A+
+STU-1621,Rohan Gupta,12-B,Science,2025-26,48,100,81.1,F
+STU-1622,Meera Gupta,11-B,Social Studies,2026-27,73,100,96.6,B
+STU-1623,Pooja Verma,12-B,Computer Science,2026-27,77,100,77.6,B+
+STU-1624,Pooja Mehta,10-A,Science,2026-27,100,100,94.6,A+
+STU-1625,Neha Verma,10-A,Science,2026-27,98,100,87.2,A+
+STU-1626,Priya Gupta,11-A,Mathematics,2026-27,65,100,87.5,C+
+STU-1627,Sneha Iyer,10-A,Computer Science,2024-25,80,100,81.5,A
+STU-1628,Meera Kapoor,11-A,Social Studies,2026-27,78,100,76.2,B+
+STU-1629,Karan Roy,11-A,Social Studies,2025-26,68,100,80.7,C+
+STU-1630,Kavya Patel,11-A,Social Studies,2024-25,86,100,100.0,A
+STU-1631,Vikram Kapoor,11-B,Computer Science,2026-27,67,100,82.2,C+
+STU-1632,Kavya Gupta,11-B,Mathematics,2025-26,74,100,85.9,B
+STU-1633,Harsh Kulkarni,10-B,Mathematics,2026-27,58,100,86.3,D
+STU-1634,Riya Reddy,10-A,Computer Science,2024-25,66,100,90.7,C+
+STU-1635,Priya Verma,10-B,Mathematics,2026-27,83,100,97.3,A
+STU-1636,Kavya Shah,11-B,Mathematics,2026-27,73,100,92.8,B
+STU-1637,Tara Gupta,12-B,English,2025-26,97,100,90.1,A+
+STU-1638,Sneha Patel,12-A,Social Studies,2026-27,70,100,86.0,B
+STU-1639,Harsh Menon,10-B,Mathematics,2026-27,56,100,96.9,D
+STU-1640,Meera Gupta,10-A,Science,2024-25,73,100,94.8,B
+STU-1641,Arjun Sharma,12-A,Social Studies,2025-26,72,100,83.8,B
+STU-1642,Tara Gupta,11-A,English,2026-27,91,100,71.7,A+
+STU-1643,Manish Das,11-A,Mathematics,2024-25,75,100,83.8,B+
+STU-1644,Aarav Das,11-B,English,2025-26,78,100,91.6,B+
+STU-1645,Vikram Nair,11-B,Science,2024-25,79,100,100.0,B+
+STU-1646,Devika Sharma,12-A,English,2025-26,64,100,100.0,C
+STU-1647,Shruti Gupta,10-B,Mathematics,2026-27,75,100,87.7,B+
+STU-1648,Nikhil Reddy,11-B,Social Studies,2026-27,79,100,83.8,B+
+STU-1649,Riya Das,11-B,Science,2026-27,75,100,88.6,B+
+STU-1650,Priya Sharma,12-B,Social Studies,2024-25,85,100,78.3,A
+STU-1651,Divya Iyer,10-B,Mathematics,2026-27,79,100,90.5,B+
+STU-1652,Nikhil Kapoor,12-B,Computer Science,2025-26,71,100,94.7,B
+STU-1653,Tara Verma,11-B,Mathematics,2025-26,93,100,80.2,A+
+STU-1654,Sneha Gupta,10-A,Mathematics,2024-25,93,100,86.7,A+
+STU-1655,Karan Sharma,10-A,Science,2024-25,85,100,71.5,A
+STU-1656,Rohan Verma,11-B,Social Studies,2025-26,92,100,90.4,A+
+STU-1657,Aarav Menon,12-B,Social Studies,2025-26,96,100,81.7,A+
+STU-1658,Tara Singh,12-B,Science,2025-26,93,100,88.8,A+
+STU-1659,Siddharth Joshi,12-A,English,2025-26,76,100,95.8,B+
+STU-1660,Aarav Joshi,12-A,Computer Science,2026-27,77,100,90.1,B+
+STU-1661,Riya Mehta,11-B,Computer Science,2024-25,84,100,87.6,A
+STU-1662,Aditi Joshi,10-A,English,2025-26,73,100,83.6,B
+STU-1663,Divya Shah,11-B,Social Studies,2024-25,66,100,94.9,C+
+STU-1664,Siddharth Gupta,11-B,English,2026-27,80,100,98.4,A
+STU-1665,Aarav Iyer,11-B,Science,2025-26,82,100,89.4,A
+STU-1666,Neha Gupta,10-B,English,2025-26,91,100,85.9,A+
+STU-1667,Manish Sen,11-B,Social Studies,2025-26,64,100,92.5,C
+STU-1668,Arjun Patel,10-B,Mathematics,2026-27,76,100,89.6,B+
+STU-1669,Devika Reddy,11-B,Computer Science,2026-27,76,100,81.6,B+
+STU-1670,Karan Shah,11-B,Mathematics,2025-26,69,100,91.4,C+
+STU-1671,Priya Nair,10-B,Social Studies,2025-26,59,100,75.3,D
+STU-1672,Divya Kulkarni,11-A,Computer Science,2025-26,65,100,86.3,C+
+STU-1673,Rohan Sen,12-B,English,2026-27,60,100,91.3,C
+STU-1674,Rohan Kapoor,10-A,English,2025-26,69,100,86.0,C+
+STU-1675,Rohan Kapoor,11-A,Science,2025-26,84,100,84.3,A
+STU-1676,Aditi Nair,11-A,Mathematics,2025-26,92,100,96.2,A+
+STU-1677,Arjun Das,12-A,Social Studies,2026-27,40,100,85.9,F
+STU-1678,Manish Menon,10-A,Computer Science,2026-27,72,100,86.4,B
+STU-1679,Sneha Menon,11-B,English,2026-27,77,100,89.9,B+
+STU-1680,Vikram Sen,11-A,Computer Science,2024-25,40,100,86.8,F
+STU-1681,Kabir Shah,10-A,Computer Science,2025-26,61,100,93.1,C
+STU-1682,Pooja Kapoor,12-A,Social Studies,2024-25,62,100,83.6,C
+STU-1683,Divya Pillai,11-A,English,2024-25,78,100,95.8,B+
+STU-1684,Tara Verma,12-B,English,2026-27,79,100,96.9,B+
+STU-1685,Tara Iyer,12-B,English,2024-25,93,100,100.0,A+
+STU-1686,Ananya Reddy,10-A,English,2025-26,66,100,93.6,C+
+STU-1687,Priya Shah,11-B,Computer Science,2025-26,76,100,90.3,B+
+STU-1688,Siddharth Kulkarni,10-B,Social Studies,2026-27,96,100,86.2,A+
+STU-1689,Neha Verma,10-B,Mathematics,2024-25,78,100,79.8,B+
+STU-1690,Priya Roy,11-B,Computer Science,2025-26,83,100,92.1,A
+STU-1691,Arjun Kulkarni,10-A,English,2026-27,92,100,87.2,A+
+STU-1692,Kabir Kapoor,10-A,Science,2024-25,82,100,86.7,A
+STU-1693,Neha Menon,10-A,Mathematics,2026-27,94,100,85.0,A+
+STU-1694,Arjun Iyer,10-A,Computer Science,2026-27,100,100,92.6,A+
+STU-1695,Devika Mehta,12-A,Mathematics,2026-27,97,100,92.3,A+
+STU-1696,Sneha Sharma,12-A,English,2024-25,86,100,94.4,A
+STU-1697,Riya Gupta,10-B,Social Studies,2024-25,65,100,87.7,C+
+STU-1698,Kavya Das,10-A,Computer Science,2024-25,79,100,89.8,B+
+STU-1699,Priya Sen,12-B,Computer Science,2026-27,97,100,81.2,A+
+STU-1700,Meera Menon,11-A,Mathematics,2024-25,78,100,87.6,B+
+STU-1701,Riya Roy,10-A,Mathematics,2026-27,60,100,82.6,C
+STU-1702,Divya Sharma,11-B,Science,2026-27,84,100,93.3,A
+STU-1703,Harsh Kapoor,10-A,Computer Science,2025-26,66,100,85.2,C+
+STU-1704,Devika Kulkarni,10-B,English,2026-27,75,100,81.1,B+
+STU-1705,Karan Singh,11-B,Computer Science,2024-25,76,100,82.9,B+
+STU-1706,Meera Das,12-B,Mathematics,2026-27,82,100,97.1,A
+STU-1707,Shruti Rao,12-B,Science,2024-25,82,100,93.8,A
+STU-1708,Aditi Rao,10-A,Mathematics,2026-27,83,100,95.4,A
+STU-1709,Devika Das,10-A,English,2024-25,57,100,94.0,D
+STU-1710,Kavya Joshi,11-A,Computer Science,2026-27,62,100,98.9,C
+STU-1711,Siddharth Kulkarni,12-A,Computer Science,2024-25,80,100,89.3,A
+STU-1712,Divya Roy,10-B,English,2024-25,69,100,88.2,C+
+STU-1713,Siddharth Pillai,11-B,Mathematics,2024-25,65,100,87.7,C+
+STU-1714,Nikhil Gupta,10-A,Social Studies,2025-26,84,100,79.7,A
+STU-1715,Siddharth Iyer,10-A,Social Studies,2025-26,83,100,96.7,A
+STU-1716,Neha Kapoor,12-B,Computer Science,2024-25,75,100,83.3,B+
+STU-1717,Siddharth Roy,11-A,Mathematics,2025-26,52,100,88.3,D
+STU-1718,Arjun Singh,11-A,Mathematics,2025-26,74,100,80.3,B
+STU-1719,Sneha Rao,11-A,Science,2026-27,74,100,92.3,B
+STU-1720,Tara Sharma,12-B,English,2026-27,75,100,87.4,B+
+STU-1721,Aditi Nair,12-A,Mathematics,2025-26,79,100,96.9,B+
+STU-1722,Riya Gupta,12-A,Social Studies,2026-27,71,100,87.8,B
+STU-1723,Kavya Pillai,10-A,English,2026-27,86,100,90.4,A
+STU-1724,Vikram Nair,12-A,Science,2025-26,78,100,84.6,B+
+STU-1725,Aditi Verma,12-A,English,2024-25,74,100,89.2,B
+STU-1726,Pooja Gupta,12-B,Science,2026-27,70,100,81.4,B
+STU-1727,Nikhil Kulkarni,10-B,Social Studies,2026-27,59,100,96.0,D
+STU-1728,Manish Joshi,10-A,English,2024-25,76,100,87.8,B+
+STU-1729,Arjun Patel,10-A,Science,2025-26,85,100,90.3,A
+STU-1730,Arjun Verma,12-A,Computer Science,2024-25,73,100,92.4,B
+STU-1731,Manish Shah,12-B,Computer Science,2024-25,74,100,91.4,B
+STU-1732,Arjun Sen,12-A,Computer Science,2024-25,65,100,100.0,C+
+STU-1733,Kabir Sharma,10-B,Mathematics,2024-25,96,100,88.5,A+
+STU-1734,Kabir Rao,12-B,Science,2026-27,61,100,97.4,C
+STU-1735,Divya Joshi,11-A,Computer Science,2024-25,100,100,93.3,A+
+STU-1736,Neha Das,10-B,Science,2025-26,78,100,90.5,B+
+STU-1737,Shruti Das,10-B,Mathematics,2025-26,66,100,89.9,C+
+STU-1738,Vikram Menon,10-A,Mathematics,2025-26,71,100,81.4,B
+STU-1739,Harsh Kulkarni,12-A,Computer Science,2025-26,94,100,84.9,A+
+STU-1740,Aarav Shah,11-A,Science,2025-26,75,100,87.3,B+
+STU-1741,Arjun Menon,10-B,Social Studies,2025-26,70,100,88.8,B
+STU-1742,Divya Singh,10-A,Computer Science,2026-27,91,100,87.4,A+
+STU-1743,Priya Bose,10-B,English,2024-25,68,100,100.0,C+
+STU-1744,Priya Verma,10-A,Computer Science,2024-25,62,100,86.6,C
+STU-1745,Harsh Patel,12-B,Science,2025-26,75,100,86.0,B+
+STU-1746,Aditi Bose,12-A,English,2025-26,93,100,88.6,A+
+STU-1747,Vikram Shah,11-B,English,2024-25,93,100,85.1,A+
+STU-1748,Rohan Joshi,12-A,Mathematics,2024-25,73,100,87.9,B
+STU-1749,Rahul Shah,12-A,Computer Science,2024-25,81,100,91.8,A
+STU-1750,Arjun Pillai,10-A,Social Studies,2025-26,70,100,78.0,B
+STU-1751,Kavya Das,12-B,Social Studies,2024-25,68,100,79.1,C+
+STU-1752,Karan Gupta,10-A,Computer Science,2024-25,100,100,88.2,A+
+STU-1753,Aditi Roy,11-B,Science,2024-25,83,100,95.5,A
+STU-1754,Kabir Patel,10-B,Science,2026-27,70,100,96.6,B
+STU-1755,Sneha Kulkarni,12-A,Mathematics,2026-27,74,100,91.8,B
+STU-1756,Meera Sharma,10-B,English,2025-26,84,100,84.3,A
+STU-1757,Sneha Pillai,12-B,English,2025-26,64,100,96.7,C
+STU-1758,Nikhil Menon,11-B,English,2026-27,91,100,86.0,A+
+STU-1759,Meera Menon,10-B,Science,2025-26,70,100,82.4,B
+STU-1760,Karan Sharma,10-A,Mathematics,2025-26,56,100,97.2,D
+STU-1761,Neha Verma,12-B,English,2024-25,70,100,78.7,B
+STU-1762,Sneha Nair,12-B,Social Studies,2024-25,80,100,99.5,A
+STU-1763,Harsh Gupta,10-B,Science,2024-25,91,100,78.0,A+
+STU-1764,Ananya Verma,12-B,Science,2024-25,85,100,100.0,A
+STU-1765,Siddharth Pillai,12-A,Science,2025-26,64,100,90.7,C
+STU-1766,Kabir Gupta,12-A,Science,2025-26,87,100,86.9,A
+STU-1767,Devika Kapoor,11-A,Mathematics,2025-26,85,100,86.0,A
+STU-1768,Devika Kulkarni,12-B,Social Studies,2025-26,91,100,88.8,A+
+STU-1769,Kavya Bose,12-B,Social Studies,2026-27,89,100,90.3,A
+STU-1770,Harsh Shah,10-B,Computer Science,2026-27,70,100,74.3,B
+STU-1771,Siddharth Pillai,10-A,Mathematics,2025-26,86,100,89.4,A
+STU-1772,Meera Shah,10-B,English,2026-27,77,100,86.4,B+
+STU-1773,Priya Verma,10-B,Mathematics,2025-26,61,100,99.7,C
+STU-1774,Arjun Rao,10-A,English,2024-25,78,100,95.9,B+
+STU-1775,Rahul Sen,11-B,Social Studies,2026-27,94,100,79.0,A+
+STU-1776,Rahul Rao,12-B,English,2024-25,77,100,91.2,B+
+STU-1777,Shruti Shah,10-A,Science,2026-27,82,100,99.1,A
+STU-1778,Harsh Bose,12-B,English,2026-27,84,100,95.8,A
+STU-1779,Priya Gupta,10-B,English,2024-25,87,100,87.4,A
+STU-1780,Aditi Iyer,12-A,Mathematics,2024-25,69,100,78.4,C+
+STU-1781,Siddharth Kulkarni,12-A,Computer Science,2025-26,100,100,85.0,A+
+STU-1782,Vikram Nair,11-A,Mathematics,2026-27,87,100,89.2,A
+STU-1783,Kavya Shah,12-A,English,2026-27,94,100,91.5,A+
+STU-1784,Nikhil Singh,12-A,Mathematics,2025-26,69,100,90.0,C+
+STU-1785,Karan Pillai,10-A,Computer Science,2026-27,100,100,89.2,A+
+STU-1786,Kabir Gupta,12-A,Social Studies,2025-26,72,100,79.9,B
+STU-1787,Nikhil Joshi,10-A,Social Studies,2025-26,67,100,100.0,C+
+STU-1788,Aarav Joshi,11-A,Social Studies,2026-27,95,100,84.1,A+
+STU-1789,Manish Kulkarni,11-B,Mathematics,2026-27,57,100,96.4,D
+STU-1790,Siddharth Roy,11-A,Computer Science,2026-27,89,100,87.7,A
+STU-1791,Shruti Roy,10-A,English,2025-26,84,100,77.1,A
+STU-1792,Riya Shah,12-A,Computer Science,2024-25,78,100,83.7,B+
+STU-1793,Rahul Joshi,10-B,Science,2024-25,64,100,85.2,C
+STU-1794,Aditi Pillai,11-B,Science,2026-27,71,100,89.1,B
+STU-1795,Rahul Nair,11-B,Mathematics,2024-25,83,100,87.5,A
+STU-1796,Kabir Roy,12-B,Social Studies,2026-27,63,100,97.2,C
+STU-1797,Manish Pillai,10-B,Computer Science,2026-27,90,100,100.0,A+
+STU-1798,Pooja Pillai,10-B,Social Studies,2026-27,78,100,81.4,B+
+STU-1799,Meera Kapoor,10-A,Computer Science,2024-25,73,100,96.3,B
+STU-1800,Siddharth Shah,11-B,Computer Science,2025-26,77,100,84.7,B+
+STU-1801,Manish Patel,12-A,English,2025-26,82,100,85.5,A
+STU-1802,Neha Reddy,11-A,Computer Science,2024-25,59,100,99.5,D
+STU-1803,Vikram Rao,10-A,English,2025-26,78,100,80.4,B+
+STU-1804,Ananya Shah,11-B,Social Studies,2024-25,60,100,88.8,C
+STU-1805,Rahul Sen,11-B,Mathematics,2026-27,90,100,95.1,A+
+STU-1806,Karan Menon,10-A,Mathematics,2024-25,95,100,87.4,A+
+STU-1807,Aarav Pillai,10-A,Social Studies,2026-27,100,100,80.4,A+
+STU-1808,Sneha Nair,11-B,Social Studies,2024-25,71,100,89.6,B
+STU-1809,Rahul Pillai,11-A,English,2026-27,76,100,94.6,B+
+STU-1810,Tara Sharma,11-A,English,2026-27,81,100,89.7,A
+STU-1811,Shruti Sharma,11-A,Mathematics,2026-27,76,100,88.5,B+
+STU-1812,Pooja Reddy,12-A,Mathematics,2025-26,87,100,90.8,A
+STU-1813,Priya Sharma,10-B,Computer Science,2025-26,74,100,90.4,B
+STU-1814,Arjun Verma,11-A,Computer Science,2025-26,95,100,79.9,A+
+STU-1815,Priya Mehta,10-A,Mathematics,2026-27,92,100,92.1,A+
+STU-1816,Siddharth Nair,10-A,Computer Science,2026-27,85,100,82.3,A
+STU-1817,Nikhil Kapoor,12-B,English,2025-26,91,100,88.9,A+
+STU-1818,Siddharth Nair,10-A,Science,2024-25,77,100,85.6,B+
+STU-1819,Karan Singh,10-B,Social Studies,2024-25,74,100,83.2,B
+STU-1820,Aarav Menon,11-B,Computer Science,2026-27,65,100,91.3,C+
+STU-1821,Pooja Das,12-B,Computer Science,2025-26,80,100,85.3,A
+STU-1822,Karan Iyer,10-A,Computer Science,2025-26,70,100,87.4,B
+STU-1823,Harsh Kulkarni,12-B,English,2025-26,73,100,87.3,B
+STU-1824,Rahul Verma,12-B,Science,2025-26,100,100,98.0,A+
+STU-1825,Neha Rao,12-B,English,2026-27,64,100,88.7,C
+STU-1826,Vikram Nair,11-B,Computer Science,2024-25,90,100,90.2,A+
+STU-1827,Ananya Mehta,11-A,Computer Science,2025-26,83,100,85.1,A
+STU-1828,Kavya Rao,10-B,Science,2024-25,81,100,87.8,A
+STU-1829,Sneha Patel,11-A,Computer Science,2025-26,66,100,85.3,C+
+STU-1830,Tara Bose,10-B,Science,2026-27,63,100,92.0,C
+STU-1831,Rahul Sharma,12-B,Science,2026-27,86,100,82.5,A
+STU-1832,Manish Reddy,11-A,Science,2025-26,73,100,90.8,B
+STU-1833,Neha Reddy,10-A,Mathematics,2026-27,84,100,95.0,A
+STU-1834,Neha Patel,10-B,Science,2026-27,65,100,94.1,C+
+STU-1835,Sneha Mehta,12-A,Science,2026-27,80,100,83.8,A
+STU-1836,Aarav Mehta,10-A,Social Studies,2024-25,100,100,89.3,A+
+STU-1837,Priya Shah,10-B,Social Studies,2025-26,69,100,75.5,C+
+STU-1838,Nikhil Kulkarni,11-A,Science,2024-25,97,100,87.9,A+
+STU-1839,Meera Kulkarni,10-B,Science,2026-27,71,100,92.4,B
+STU-1840,Meera Shah,11-B,English,2026-27,80,100,76.1,A
+STU-1841,Ananya Gupta,12-A,Science,2026-27,74,100,89.1,B
+STU-1842,Arjun Reddy,12-A,Mathematics,2024-25,81,100,79.3,A
+STU-1843,Kabir Kulkarni,12-B,Computer Science,2025-26,79,100,95.7,B+
+STU-1844,Meera Shah,10-A,Mathematics,2026-27,62,100,87.0,C
+STU-1845,Neha Sen,11-B,English,2024-25,71,100,91.6,B
+STU-1846,Harsh Das,11-B,Science,2025-26,78,100,84.1,B+
+STU-1847,Rohan Reddy,10-A,Science,2025-26,83,100,96.3,A
+STU-1848,Nikhil Verma,11-A,Social Studies,2026-27,90,100,85.7,A+
+STU-1849,Divya Sharma,12-B,Social Studies,2024-25,75,100,95.4,B+
+STU-1850,Devika Bose,11-A,Social Studies,2026-27,87,100,84.5,A
+STU-1851,Pooja Nair,10-B,English,2026-27,89,100,78.0,A
+STU-1852,Vikram Kulkarni,12-A,Computer Science,2024-25,83,100,85.3,A
+STU-1853,Neha Pillai,12-B,English,2025-26,100,100,85.2,A+
+STU-1854,Kavya Nair,10-A,Mathematics,2025-26,58,100,97.9,D
+STU-1855,Sneha Nair,12-A,English,2026-27,62,100,98.5,C
+STU-1856,Aarav Iyer,10-A,Social Studies,2025-26,98,100,72.6,A+
+STU-1857,Sneha Reddy,11-B,Computer Science,2024-25,88,100,87.3,A
+STU-1858,Harsh Gupta,11-B,Mathematics,2024-25,90,100,85.7,A+
+STU-1859,Karan Kulkarni,12-A,Science,2025-26,96,100,80.7,A+
+STU-1860,Nikhil Sharma,12-B,English,2024-25,82,100,86.6,A
+STU-1861,Sneha Mehta,11-B,English,2025-26,100,100,87.7,A+
+STU-1862,Riya Nair,10-A,Mathematics,2024-25,53,100,93.2,D
+STU-1863,Ananya Patel,10-A,English,2024-25,98,100,94.1,A+
+STU-1864,Rahul Joshi,10-B,English,2026-27,54,100,82.6,D
+STU-1865,Manish Reddy,10-B,English,2026-27,77,100,88.6,B+
+STU-1866,Neha Patel,12-B,Mathematics,2026-27,100,100,87.8,A+
+STU-1867,Devika Kulkarni,10-A,Mathematics,2026-27,80,100,100.0,A
+STU-1868,Rohan Joshi,12-A,English,2025-26,76,100,88.9,B+
+STU-1869,Manish Reddy,10-A,Mathematics,2025-26,69,100,95.3,C+
+STU-1870,Meera Kulkarni,11-A,Mathematics,2024-25,86,100,88.1,A
+STU-1871,Neha Joshi,12-A,Social Studies,2024-25,63,100,93.8,C
+STU-1872,Priya Das,10-B,Computer Science,2024-25,54,100,90.7,D
+STU-1873,Rohan Shah,11-A,English,2026-27,71,100,79.2,B
+STU-1874,Pooja Das,11-B,Mathematics,2025-26,77,100,81.8,B+
+STU-1875,Divya Menon,10-A,Science,2024-25,67,100,95.9,C+
+STU-1876,Shruti Kapoor,11-A,Computer Science,2025-26,73,100,89.3,B
+STU-1877,Riya Patel,11-A,Mathematics,2025-26,51,100,87.2,D
+STU-1878,Neha Nair,11-A,Computer Science,2025-26,67,100,88.2,C+
+STU-1879,Vikram Patel,12-A,Mathematics,2024-25,87,100,78.5,A
+STU-1880,Harsh Kapoor,10-A,Computer Science,2025-26,69,100,88.4,C+
+STU-1881,Aditi Shah,10-A,Science,2025-26,78,100,80.4,B+
+STU-1882,Kavya Sharma,12-B,Science,2024-25,77,100,90.6,B+
+STU-1883,Meera Bose,11-B,Mathematics,2026-27,71,100,84.4,B
+STU-1884,Harsh Rao,11-B,Social Studies,2025-26,93,100,77.9,A+
+STU-1885,Sneha Mehta,10-B,English,2025-26,80,100,84.7,A
+STU-1886,Rohan Roy,10-B,Mathematics,2025-26,85,100,89.4,A
+STU-1887,Ananya Joshi,10-B,Mathematics,2025-26,95,100,94.3,A+
+STU-1888,Rohan Shah,10-A,Mathematics,2025-26,93,100,81.4,A+
+STU-1889,Kabir Shah,10-A,Mathematics,2025-26,92,100,86.0,A+
+STU-1890,Sneha Mehta,12-A,Science,2024-25,84,100,87.8,A
+STU-1891,Kavya Reddy,10-A,Computer Science,2026-27,95,100,91.0,A+
+STU-1892,Sneha Reddy,11-B,Social Studies,2025-26,81,100,100.0,A
+STU-1893,Pooja Verma,10-A,Computer Science,2024-25,74,100,90.0,B
+STU-1894,Nikhil Patel,11-B,Mathematics,2024-25,85,100,95.4,A
+STU-1895,Harsh Kulkarni,12-A,Science,2025-26,70,100,84.7,B
+STU-1896,Aditi Verma,10-A,Social Studies,2024-25,87,100,100.0,A
+STU-1897,Ananya Gupta,10-B,Social Studies,2024-25,62,100,94.0,C
+STU-1898,Tara Kulkarni,12-A,Computer Science,2024-25,91,100,85.1,A+
+STU-1899,Manish Menon,12-B,Mathematics,2025-26,59,100,90.0,D
+STU-1900,Vikram Pillai,12-A,Social Studies,2026-27,66,100,90.6,C+
+STU-1901,Aarav Roy,11-A,Mathematics,2025-26,72,100,86.0,B
+STU-1902,Rohan Patel,10-A,Social Studies,2025-26,57,100,89.0,D
+STU-1903,Meera Sharma,12-A,Science,2024-25,66,100,89.9,C+
+STU-1904,Ananya Verma,12-B,Mathematics,2026-27,78,100,88.5,B+
+STU-1905,Harsh Sen,11-B,Mathematics,2024-25,68,100,91.3,C+
+STU-1906,Nikhil Das,11-A,Science,2024-25,100,100,94.9,A+
+STU-1907,Priya Singh,12-A,Mathematics,2026-27,78,100,84.8,B+
+STU-1908,Shruti Singh,12-B,Mathematics,2024-25,100,100,100.0,A+
+STU-1909,Vikram Rao,10-B,Science,2026-27,73,100,94.3,B
+STU-1910,Sneha Singh,11-A,Social Studies,2026-27,56,100,90.7,D
+STU-1911,Arjun Shah,11-A,Computer Science,2025-26,54,100,86.1,D
+STU-1912,Kavya Rao,11-A,Social Studies,2024-25,75,100,82.4,B+
+STU-1913,Meera Roy,12-B,English,2025-26,73,100,88.5,B
+STU-1914,Harsh Kulkarni,10-A,Computer Science,2025-26,88,100,87.6,A
+STU-1915,Nikhil Menon,10-A,Science,2025-26,91,100,72.7,A+
+STU-1916,Vikram Sharma,12-A,Mathematics,2026-27,73,100,86.7,B
+STU-1917,Rohan Rao,11-B,Computer Science,2024-25,87,100,82.6,A
+STU-1918,Aarav Verma,12-B,Science,2024-25,74,100,73.4,B
+STU-1919,Harsh Nair,10-A,Science,2026-27,89,100,93.0,A
+STU-1920,Rohan Mehta,10-A,Mathematics,2024-25,79,100,85.1,B+
+STU-1921,Pooja Nair,10-B,Social Studies,2026-27,71,100,95.6,B
+STU-1922,Divya Menon,12-A,English,2026-27,64,100,91.2,C
+STU-1923,Vikram Patel,10-A,Mathematics,2026-27,74,100,86.0,B
+STU-1924,Sneha Sen,11-A,Science,2026-27,88,100,80.0,A
+STU-1925,Manish Kapoor,10-B,Mathematics,2025-26,74,100,89.2,B
+STU-1926,Nikhil Kapoor,11-A,English,2024-25,54,100,77.9,D
+STU-1927,Shruti Joshi,11-B,Social Studies,2024-25,83,100,98.2,A
+STU-1928,Ananya Sen,10-B,English,2024-25,69,100,98.0,C+
+STU-1929,Arjun Iyer,11-B,Mathematics,2026-27,79,100,96.2,B+
+STU-1930,Sneha Nair,12-B,English,2025-26,62,100,85.5,C
+STU-1931,Kavya Shah,10-B,Science,2024-25,50,100,89.7,D
+STU-1932,Meera Reddy,12-B,Social Studies,2026-27,65,100,85.5,C+
+STU-1933,Devika Mehta,10-A,Computer Science,2026-27,71,100,90.2,B
+STU-1934,Pooja Iyer,11-A,Computer Science,2024-25,66,100,78.2,C+
+STU-1935,Harsh Mehta,12-B,Science,2024-25,70,100,100.0,B
+STU-1936,Pooja Rao,12-A,Computer Science,2025-26,83,100,81.1,A
+STU-1937,Aarav Iyer,11-A,Science,2026-27,68,100,87.3,C+
+STU-1938,Sneha Menon,10-A,English,2026-27,81,100,84.5,A
+STU-1939,Shruti Gupta,10-B,English,2024-25,66,100,97.3,C+
+STU-1940,Aditi Verma,11-A,Science,2026-27,79,100,96.2,B+
+STU-1941,Aditi Mehta,10-B,Mathematics,2025-26,65,100,94.7,C+
+STU-1942,Rahul Roy,11-B,Mathematics,2025-26,84,100,82.7,A
+STU-1943,Riya Shah,11-B,Computer Science,2024-25,72,100,87.0,B
+STU-1944,Kavya Gupta,10-A,English,2025-26,89,100,96.1,A
+STU-1945,Kavya Rao,11-B,English,2025-26,81,100,91.7,A
+STU-1946,Divya Shah,11-B,Social Studies,2025-26,95,100,92.4,A+
+STU-1947,Siddharth Rao,11-A,English,2024-25,58,100,88.9,D
+STU-1948,Nikhil Bose,12-B,Social Studies,2024-25,86,100,88.9,A
+STU-1949,Rahul Iyer,11-A,English,2025-26,64,100,79.0,C
+STU-1950,Aarav Nair,10-B,Mathematics,2026-27,100,100,98.5,A+
+STU-1951,Karan Iyer,12-A,Computer Science,2025-26,68,100,82.1,C+
+STU-1952,Sneha Roy,12-B,Mathematics,2025-26,67,100,88.9,C+
+STU-1953,Karan Das,12-B,English,2025-26,78,100,92.2,B+
+STU-1954,Kavya Roy,10-B,Computer Science,2025-26,76,100,96.4,B+
+STU-1955,Aditi Mehta,11-A,Mathematics,2026-27,93,100,78.8,A+
+STU-1956,Pooja Mehta,12-A,Social Studies,2025-26,66,100,85.1,C+
+STU-1957,Karan Menon,11-A,Social Studies,2024-25,80,100,73.7,A
+STU-1958,Riya Iyer,11-A,Computer Science,2025-26,69,100,78.3,C+
+STU-1959,Riya Bose,10-B,Social Studies,2024-25,68,100,82.9,C+
+STU-1960,Meera Bose,12-A,Computer Science,2024-25,70,100,83.7,B
+STU-1961,Divya Shah,12-A,Computer Science,2024-25,56,100,95.1,D
+STU-1962,Nikhil Kulkarni,12-B,Social Studies,2026-27,73,100,89.8,B
+STU-1963,Sneha Verma,10-A,English,2024-25,65,100,81.9,C+
+STU-1964,Sneha Verma,10-A,Mathematics,2024-25,76,100,87.4,B+
+STU-1965,Aditi Iyer,10-B,English,2026-27,76,100,86.7,B+
+STU-1966,Sneha Singh,12-B,Science,2025-26,85,100,77.9,A
+STU-1967,Pooja Menon,12-A,Computer Science,2024-25,76,100,100.0,B+
+STU-1968,Vikram Singh,10-B,Science,2025-26,67,100,84.4,C+
+STU-1969,Ananya Roy,12-A,Computer Science,2026-27,71,100,100.0,B
+STU-1970,Harsh Nair,11-B,Science,2025-26,67,100,81.3,C+
+STU-1971,Karan Joshi,12-B,Social Studies,2025-26,100,100,89.8,A+
+STU-1972,Divya Mehta,12-A,Mathematics,2024-25,73,100,86.6,B
+STU-1973,Kavya Menon,12-B,Social Studies,2025-26,82,100,100.0,A
+STU-1974,Rohan Reddy,12-A,Science,2025-26,100,100,100.0,A+
+STU-1975,Rahul Verma,10-A,English,2024-25,86,100,89.8,A
+STU-1976,Tara Verma,11-B,Science,2025-26,82,100,90.7,A
+STU-1977,Ananya Reddy,11-A,Science,2025-26,60,100,90.1,C
+STU-1978,Rahul Pillai,10-A,Mathematics,2024-25,76,100,86.6,B+
+STU-1979,Kabir Patel,10-B,Science,2025-26,82,100,96.7,A
+STU-1980,Kavya Patel,11-A,English,2024-25,78,100,98.7,B+
+STU-1981,Meera Gupta,10-A,Science,2026-27,76,100,84.0,B+
+STU-1982,Siddharth Nair,11-A,Mathematics,2024-25,59,100,82.6,D
+STU-1983,Nikhil Sen,11-B,Computer Science,2025-26,94,100,79.4,A+
+STU-1984,Harsh Singh,10-A,Mathematics,2024-25,79,100,100.0,B+
+STU-1985,Sneha Singh,11-B,Computer Science,2024-25,69,100,97.7,C+
+STU-1986,Sneha Singh,12-A,Mathematics,2024-25,90,100,86.3,A+
+STU-1987,Rahul Roy,12-B,English,2026-27,85,100,90.2,A
+STU-1988,Ananya Sen,11-B,Social Studies,2026-27,83,100,89.5,A
+STU-1989,Arjun Das,11-B,Mathematics,2025-26,100,100,94.3,A+
+STU-1990,Divya Singh,11-B,Science,2026-27,77,100,80.9,B+
+STU-1991,Arjun Kapoor,10-A,Social Studies,2026-27,97,100,94.8,A+
+STU-1992,Harsh Menon,11-B,Social Studies,2026-27,70,100,72.5,B
+STU-1993,Aarav Joshi,12-B,Science,2026-27,80,100,82.1,A
+STU-1994,Sneha Verma,11-B,Computer Science,2024-25,89,100,96.4,A
+STU-1995,Kabir Mehta,10-A,Computer Science,2024-25,50,100,85.0,D
+STU-1996,Aditi Kulkarni,11-B,Mathematics,2025-26,64,100,94.3,C
+STU-1997,Rahul Das,11-A,Mathematics,2024-25,67,100,93.7,C+
+STU-1998,Siddharth Das,10-A,English,2024-25,46,100,82.8,F
+STU-1999,Vikram Reddy,12-B,Science,2025-26,56,100,81.8,D
+STU-2000,Kavya Nair,10-A,Science,2026-27,65,100,98.5,C+
